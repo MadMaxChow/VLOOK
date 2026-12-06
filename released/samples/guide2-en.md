@@ -1,10 +1,10 @@
 ---
 title: Guide ▲ Advanced - VLOOK™ - Elegant and Practical Typora Theme & Plugin
 author: MAX°孟兆
-date: 2026-10-12
+date: 2026-10-30
 copyright: Copyright © 2016-2026 MAX°DESIGN. All rights reserved.
 rights: This work is licensed under the MIT License. For details, see the LICENSE file.
-version: V2026.10.1
+version: V2026.10.2
 tags: Code, Button, Cover & Back Cover, Columns, Caption, Tab Group, Content Marking, Mermaid, Formula, Multimedia
 vlook-footer: <a href="index.html">Introduction</a>	|	Guide for <a href='guide-en.html'>Basic</a>  ❯  <strong>Advanced</strong>  ❯  <a href='guide3-en.html'>Exploration</a>
 description: Regarding VLOOK™: Code, button, Cover and Back Pages, Column Layouts, Captions, Tab Groups, Content Markups (GitHub-style Alerts / Tags / Progress Bars / Breadcrumbs / Scratch Card / Phonetic Annotations), Mermaid Diagrams, Mathematical Formulas, and Multimedia
@@ -54,7 +54,7 @@ vlook-doc-lib:
 
 <u>**Thanks to donors who supported VLOOK™ (partial list) / Thanks for donate VLOOK™ (partial donors)**</u>
 
-==**Peter**_~PuOgRd~_、**绿邃清幽**_~CyBuAq~_、**李导996**_~CyBuAq~_、**fanky**_~CyBuAq~_、**＊丽**_~CyBuAq~_、**杨琛**_~CyBuAq~_、**＊哦**_~GnBn~_、**＊豫**_~GnBn~_、**l＊a**_~GnBn~_、**＊o**_~GnBn~_、C＊r、ocean、swingingroi、＊胡、K＊y、行川、＊药、＊山、＊魂、＊士、＊狗、＊R、＊Z、＊川、l＊n、＊朽、＊杰、A＊C、W＊l、＊山、J＊o、韩宗辉、＊星、一叶知秋、d＊、＊军、＊鹏、＊无、H＊t、＊二、＊宇、＊辉、＊秋、＊笑、＊心、整＊9、＊国、＊哥、乌拉、＊龙、远方眼前、＊雩、＊应、＊销、E＊y、…==
+==**Peter**_~PuOgRd~_、**绿邃清幽**_~CyBuAq~_、**李导996**_~CyBuAq~_、**fanky**_~CyBuAq~_、**＊丽**_~CyBuAq~_、**杨琛**_~CyBuAq~_、**＊哦**_~GnBn~_、**＊豫**_~GnBn~_、**l＊a**_~GnBn~_、**＊o**_~GnBn~_、＊辰、C＊r、ocean、swingingroi、＊胡、K＊y、行川、＊药、＊山、＊魂、＊士、＊狗、＊R、＊Z、＊川、l＊n、＊朽、＊杰、A＊C、W＊l、＊山、J＊o、韩宗辉、＊星、一叶知秋、d＊、＊军、＊鹏、＊无、H＊t、＊二、＊宇、＊辉、＊秋、＊笑、＊心、整＊9、＊国、＊哥、乌拉、＊龙、远方眼前、＊雩、＊应、＊销、E＊y、…==
 
 ---
 
@@ -511,7 +511,7 @@ _^tab^_
 ###### Example of this document's cover content
 
 ```markdown
-###### ~VLOOK™~<br>Give your Markdown a new way to _^play^_<br>──<br><u>Quick Reference Manual<br>(Part.II)</u><br>*Latest version`V2026.10.1`*<br><br>**MAX°Mengzhao**<br>*Copyright © 2016-2026 MAX°DESIGN. All rights reserved.*
+###### ~VLOOK™~<br>Give your Markdown a new way to _^play^_<br>──<br><u>Quick Reference Manual<br>(Part.II)</u><br>*Latest version`V2026.10.2`*<br><br>**MAX°Mengzhao**<br>*Copyright © 2016-2026 MAX°DESIGN. All rights reserved.*
 ```
 
 ###### Example of this document's back cover content
@@ -521,6 +521,8 @@ _^tab^_
 ```
 
 
+
+> VLOOK™ Built-in original themes for various scenarios, surpassing expectations for Markdown themes！Learn more [Template Themes](guide3-en.md#Template Themes)
 
 <u>If you want a more personalized cover and back cover design, you can subscribe to VLOOK™’s ==Custom Theme Service== .</u>
 
@@ -1409,21 +1411,23 @@ _^tab^_
 
 # °Content Marking
 
-## GitHub Style Alert
+## GitHub Style Alert / Callout
 
-*Markdown Fans`Q`*「**Does VLOOK™ theme support [GitHub Style Alert](https://github.com/orgs/community/discussions/16925)?** (Requires [*Typora`1.8.3+`*](https://typoraio.cn/releases/all) or higher version)」
+*Markdown Fans`Q`*「**Does VLOOK™ theme support [GitHub Style Alert / Callout](https://github.com/orgs/community/discussions/16925)?** (Requires [*Typora`1.8.3+`*](https://typoraio.cn/releases/all) or higher version)」
 
 *VLOOK`A`*_~T2~_ Has adapted and optimized in terms of typesetting styles, while supporting automatic matching of "information category names" in multilingual environments.
 
 > **Availability ••• *`Editing`✓ Supported*_~Gn~_  *`Export HTML`✓ Supported*_~Gn~_**
 
-<u>GitHub Style Alert is primarily used in documents for reminders, notes, or emphasizing key information through specific typesetting styles, consisting of corresponding information category icons, names, content, etc.</u>
+=="GitHub Style Alert / Callout" is primarily used in documents for reminders, notes, or emphasizing key information through specific typesetting styles, consisting of corresponding information category icons, names, content, etc.==
+
+### GSA / Callout Styling Optimization
 
 
 
 ---
 
-> **VLOOK™ Optimizations for GSA**
+> **Style Optimization Scope**
 >
 > - Provides multiple style options including "**Regular**, **Flat**, **Emphasized**", which can be specified through [Custom Theme](guide3-en.md#Template Themes) configuration;
 > - Adapts styling for "text links, button, highlights" within to match the color scheme of corresponding information categories.
@@ -1453,6 +1457,8 @@ _^tab^_
 
 > [!NOTE]
 >
+> **This is the subtitle of GitHub Style Alert / Callout**
+>
 > - ==Highlights== information that users should take into account, even when skimming.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
 >
 > （**Memo**. ==Emphasizes== information users should consider even while browsing）[<kbd>![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
@@ -1460,6 +1466,8 @@ _^tab^_
 
 
 > [!TIP]
+>
+> **This is the subtitle of GitHub Style Alert / Callout**
 >
 > 1. Optional information to help a user be ==more successful==.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
 >
@@ -1469,6 +1477,8 @@ _^tab^_
 
 > [!IMPORTANT]
 >
+> **This is the subtitle of GitHub Style Alert / Callout**
+>
 > Crucial information ==necessary== for users to succeed.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
 >
 > （**Important**. Information ==critical== for user success）[<kbd>![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
@@ -1477,6 +1487,8 @@ _^tab^_
 
 > [!WARNING]
 >
+> **This is the subtitle of GitHub Style Alert / Callout**
+>
 > Critical content demanding immediate user attention due to ==high risks==.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
 >
 > （**Warning**. Indicates a ==high-risk== situation that requires the user's immediate attention）[<kbd>![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
@@ -1484,6 +1496,8 @@ _^tab^_
 
 
 > [!CAUTION]
+>
+> **This is the subtitle of GitHub Style Alert / Callout**
 >
 > ==Negative potential== consequences of an action.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
 >
@@ -1614,29 +1628,45 @@ _^tab^_
 >
 > > [!NOTE]
 > >
-> > NOTE
+> > **This is the subtitle of GitHub Style Alert / Callout**
+> >
+> > 📘NOTE
 >
 > > [!TIP]
 > >
-> > TIP
+> > **This is the subtitle of GitHub Style Alert / Callout**
+> >
+> > 💡TIP
 >
 > > [!IMPORTANT]
 > >
-> > IMPORTANT
+> > **This is the subtitle of GitHub Style Alert / Callout**
+> >
+> > ☂️IMPORTANT
 >
 > > [!WARNING]
 > >
-> > WARNING
+> > **This is the subtitle of GitHub Style Alert / Callout**
+> >
+> > 🚫WARNING
 >
 > > [!CAUTION]
 > >
-> > CAUTION
+> > **This is the subtitle of GitHub Style Alert / Callout**
+> >
+> > ⚠️CAUTION
 
+### GSA / Callout Subtitle
 
-
-> **VLOOK™ also supports column layout for GitHub Style Alert**
+> **VLOOK™ supports "Subtitle" for GitHub Style Alert / Callout like "Blockquote Subtitle" (only Top Style)**
 >
-> [<kbd>Content details ❯ GitHub Style Alert Columns</kbd>](#GitHub Style Alert Columns)
+> [<kbd>Details ❯ Blockquote Subtitle</kbd>](guide-en.md#Blockquote Subtitle)
+
+### GSA / Callout Columns
+
+> **VLOOK™  supports "Columns"  for GitHub Style Alert / Callout**
+>
+> [<kbd>Details ❯ GitHub Style Alert Columns</kbd>](#GitHub Style Alert Columns)
 
 
 
@@ -2441,74 +2471,15 @@ You can also index-en.md**reference block formula numbers for navigation**, for 
 
 > **Availability ••• *`Editing`✓ Supported*_~Gn~_  *`Export to HTML`✓ Supported*_~Gn~_**
 
+
+
+**[<kbd>Details ❯ Streaming Platforms Sample</kbd>](sample-sp-video-en.md)**
+
+
+
 > [!TIP]
 >
 > Embedded videos from streaming platforms also support **captions and automatic numbering**, using the same approach as for **tables** … [Learn More ❯](guide-en.md#Table Caption & Auto-numbering)
-
-### Bilibili Videos
-
-*==Embedded Bilibili Video (Landscape)==*
-
-<iframe loading="lazy" src="//player.bilibili.com/player.html?isOutside=true&aid=113423643837219&bvid=BV1miDpY5ERh&cid=26611613913&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-
-> ###### How do I get the Bilibili video embed code?
->
-> ![Get Bilibili Embed Code](pic/bili-share-iframe.png#400w)
->
-> (If the video cannot be played after exporting to HTML, please check whether the `src` value in the embed code is missing the `https:` prefix. Add it manually and try again.)
-
-> ###### It is recommended to disable autoplay
->
-> Since Bilibili videos autoplay by default, you can disable this behavior by appending `autoplay=0` to the end of the `src` URL in the embed code, as shown below:
->
-> *==Example of disabling autoplay==*
->
-> ```html
-> <iframe src="https://player.bilibili.com/player.html?bvid=BV1zhaiegE73&page=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
-> ```
-
-> ###### Why can't embedded Bilibili videos be played when opening the exported HTML locally?
->
-> This is because the video URL (`src`) in the embed code provided by the Bilibili website does not include the `https:` prefix. Simply add it manually.
-
-### Douyin Videos
-
-*==Embedded Douyin Video (Portrait)==*
-
-<iframe loading="lazy" src="https://open.douyin.com/player/video?vid=7122698345268743431#pt" scrolling="no" border="0" frameborder="0" framespacing="0" allowfullscreen="true"></iframe>
-
-> ###### How do I get the Douyin video embed code?
->
-> Although Douyin does not officially provide an embed code like Bilibili, you can use the Bilibili embed code as a template and simply replace the `src` value with the Douyin video streaming URL.
->
-> The Douyin streaming URL specifies the target video using the `vid` parameter. You can obtain this identifier by opening the video from the [Douyin homepage](https://www.douyin.com/discover) in a desktop browser, then copying the value following `modal_id=` from the address bar. For example:
->
-> *==Browser address after opening a Douyin video==*
->
-> ```http
-> https://www.douyin.com/discover?modal_id=7365002781440085275
-> ```
->
-> *==Douyin video embed code template==*
->
-> ```html
-> <iframe src="https://open.douyin.com/player/video?vid=7122698345268743431#portrait" scrolling="no" border="0" frameborder="0" framespacing="0" allowfullscreen="true"></iframe>
-> ```
-
-> [!TIP]
->
-> Videos from all streaming platforms are displayed in **landscape mode** by default. To display a video in **portrait mode**, simply append `#pt` to the end of the `src` URL in the embed code.
-
-### Tencent Video
-
-*==Embedded Tencent Video==*
-
-<iframe loading="lazy" frameborder="0" src="https://v.qq.com/txp/iframe/player.html?vid=w3533fllb37" allowFullScreen="true"></iframe>
-
-> ###### How do I get the Tencent Video embed code?
->
-> ![Get Tencent Video Embed Code](pic/vqq-share-iframe.png#400w)
-> 
 
 ## Standard Videos
 

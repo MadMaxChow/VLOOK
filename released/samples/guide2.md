@@ -1,10 +1,10 @@
 ---
 title: 攻略 ▲ 进阶 - VLOOK™ - 优雅好用的 Typora / Markdown 主题与排版增强插件
 author: MAX°孟兆
-date: 2026-10-12
+date: 2026-10-30
 copyright: Copyright © 2016-2026 MAX°DESIGN. All rights reserved.
 rights: 本作品采用 MIT 许可证授权，详见 LICENSE 文件。
-version: V2026.10.1
+version: V2026.10.2
 tags: 代码, 按钮, 封面与封底, 分栏, 题注, 页签组, 内容标记, Mermaid, 公式, 多媒体
 vlook-footer: <a href="index.html">简介</a>	|	攻略之 <a href='guide.html'>基础</a>  ❯  <strong>进阶</strong>  ❯  <a href='guide3.html'>探索</a>
 description: 关于 VLOOK™ 的代码、按钮、封面与封底、分栏、题注、页签组、内容标记（GitHub Style Alert/标签/进度条/面包屑/刮刮卡/注音）、Mermaid、公式、多媒体
@@ -54,7 +54,7 @@ vlook-doc-lib:
 
 <u>**感谢打赏支持 VLOOK™ 的客官（部分名单）/ Thanks for donate VLOOK™ (partial donors)**</u>
 
-==**Peter**_~PuOgRd~_、**绿邃清幽**_~CyBuAq~_、**李导996**_~CyBuAq~_、**fanky**_~CyBuAq~_、**＊丽**_~CyBuAq~_、**杨琛**_~CyBuAq~_、**＊哦**_~GnBn~_、**＊豫**_~GnBn~_、**l＊a**_~GnBn~_、**＊o**_~GnBn~_、C＊r、ocean、swingingroi、＊胡、K＊y、行川、＊药、＊山、＊魂、＊士、＊狗、＊R、＊Z、＊川、l＊n、＊朽、＊杰、A＊C、W＊l、＊山、J＊o、韩宗辉、＊星、一叶知秋、d＊、＊军、＊鹏、＊无、H＊t、＊二、＊宇、＊辉、＊秋、＊笑、＊心、整＊9、＊国、＊哥、乌拉、＊龙、远方眼前、＊雩、＊应、＊销、E＊y、…==
+==**Peter**_~PuOgRd~_、**绿邃清幽**_~CyBuAq~_、**李导996**_~CyBuAq~_、**fanky**_~CyBuAq~_、**＊丽**_~CyBuAq~_、**杨琛**_~CyBuAq~_、**＊哦**_~GnBn~_、**＊豫**_~GnBn~_、**l＊a**_~GnBn~_、**＊o**_~GnBn~_、＊辰、C＊r、ocean、swingingroi、＊胡、K＊y、行川、＊药、＊山、＊魂、＊士、＊狗、＊R、＊Z、＊川、l＊n、＊朽、＊杰、A＊C、W＊l、＊山、J＊o、韩宗辉、＊星、一叶知秋、d＊、＊军、＊鹏、＊无、H＊t、＊二、＊宇、＊辉、＊秋、＊笑、＊心、整＊9、＊国、＊哥、乌拉、＊龙、远方眼前、＊雩、＊应、＊销、E＊y、…==
 
 ---
 
@@ -525,7 +525,7 @@ _^tab^_
 ###### 本文档的封面内容示例
 
 ```markdown
-###### ~VLOOK™~<br>让你的 Markdown 有了新看_^wán^_法<br>──<br><u>使用攻略<br>(Part.II)</u><br>*最新版本`V2026.10.1`*<br><br>**MAX°孟兆**<br>*Copyright © 2016-2026 MAX°DESIGN. All rights reserved.*
+###### ~VLOOK™~<br>让你的 Markdown 有了新看_^wán^_法<br>──<br><u>使用攻略<br>(Part.II)</u><br>*最新版本`V2026.10.2`*<br><br>**MAX°孟兆**<br>*Copyright © 2016-2026 MAX°DESIGN. All rights reserved.*
 ```
 
 ###### 本文档的封底内容示例
@@ -533,6 +533,12 @@ _^tab^_
 ```markdown
 # The End
 ```
+
+
+
+
+
+> VLOOK™ 已内置了多套原创、独具气质的模板主题，能满足多种应用场景需要，完全超越你对 Markdown 主题的印象！～详见：[模板主题](guide3.md#模板主题)
 
 
 
@@ -1426,19 +1432,21 @@ _^tab^_
 
 ## GitHub Style Alert
 
-*Markdown 粉`Q`*「**VLOOK™ 的主题支持 [GitHub Style Alert](https://github.com/orgs/community/discussions/16925) 吗？**（需要 [*Typora`1.8.3+`*](https://typoraio.cn/releases/all) 或更高版本支持）」
+*Markdown 粉`Q`*「**VLOOK™ 的主题支持 [GitHub Style Alert / Callout](https://github.com/orgs/community/discussions/16925) 吗？**（需要 [*Typora`1.8.3+`*](https://typoraio.cn/releases/all) 或更高版本支持）」
 
 *VLOOK`A`*_~T2~_ 在排版样式等方面进行适配和优化，同时支持「信息分类名称」自动匹配多语言环境。
 
 > **适用范围 ••• *`编辑时`✓ 支持*_~Gn~_  *`导出 HTML`✓ 支持*_~Gn~_**
 
-<u>GitHub Style Alert 在文档中主要用于提示、备忘或强调关键信息时使用的排版样式，由对应信息分类的图标、名称、内容等组成。</u>
+==「GitHub Style Alert / Callout」在文档中主要用于提示、备忘或强调关键信息时使用的排版样式，由对应信息分类的图标、名称、内容等组成。==
+
+### GSA / Callouts样式优化
 
 
 
 ---
 
-> **VLOOK™ 对 GSA 的优化**
+> **样式优化范围**
 >
 > - 提供了「**常规**、**扁平**、**强调**」多种样式风格，可通过 [定制主题](guide3.md#定制模板主题) 方式进行任意指定风格；
 > - 对其内的「文本链接、按钮、高亮」的样式都适配为对应的信息分类的配色。
@@ -1466,43 +1474,55 @@ _^tab^_
 
 
 
+
+
 > [!NOTE]
 >
-> - ==Highlights== information that users should take into account, even when skimming.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
+> **这是 GitHub Style Alert / Callout 的小标题**
 >
-> （**备忘**。==突出==用户在浏览时也应考虑的信息）[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
+> - ==Highlights== information that users should take into account, even when skimming.  [![](pic/icon-more.svg) Learn More ![](pic/icon-more.svg)](https://github.com/orgs/community/discussions/16925)
+>
+> （**备忘**。==突出==用户在浏览时也应考虑的信息）[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925)*
 
 
 
 > [!TIP]
 >
-> 1. Optional information to help a user be ==more successful==.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
+> **这是 GitHub Style Alert / Callout 的小标题**
 >
-> （**提示**。可选信息，帮助用户取得==更大成功==）[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
+> 1. Optional information to help a user be ==more successful==.  [![](pic/icon-more.svg) Learn More ![](pic/icon-more.svg)](https://github.com/orgs/community/discussions/16925)
+>
+> （**提示**。可选信息，帮助用户取得==更大成功==）[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925)*
 
 
 
 > [!IMPORTANT]
 >
-> Crucial information ==necessary== for users to succeed.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
+> **这是 GitHub Style Alert / Callout 的小标题**
 >
-> （**重要的**。对用户成功==至关重要==的信息）[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
+> Crucial information ==necessary== for users to succeed.  [![](pic/icon-more.svg) Learn More ![](pic/icon-more.svg)](https://github.com/orgs/community/discussions/16925)
+>
+> （**重要的**。对用户成功==至关重要==的信息）[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925)*
 
 
 
 > [!WARNING]
 >
-> Critical content demanding immediate user attention due to ==high risks==.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
+> **这是 GitHub Style Alert / Callout 的小标题**
 >
-> （**警告**。由于==较大风险==，需要用户立即重视相关内容）[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
+> Critical content demanding immediate user attention due to ==potential risks==.  [![](pic/icon-more.svg) Learn More ![](pic/icon-more.svg)](https://github.com/orgs/community/discussions/16925)
+>
+> （**注意**。由于==潜在风险==，需要用户立即关注的关键内容）[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925)*
 
 
 
 > [!CAUTION]
 >
-> ==Negative potential== consequences of an action.  [![](pic/icon-more.svg?fill=text#icon) Learn More ![](pic/icon-more.svg?fill=text#icon)](https://github.com/orgs/community/discussions/16925)
+> **这是 GitHub Style Alert / Callout 的小标题**
 >
-> （**注意**。行动的潜在==负面后果==，需要小心谨慎）[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg?fill=text#icon) 了解更多 ![](pic/icon-more.png?fill=text#icon)</kbd>](https://github.com/orgs/community/discussions/16925)*
+> ==Negative potential== consequences of an action.  [![](pic/icon-more.svg) Learn More ![](pic/icon-more.svg)](https://github.com/orgs/community/discussions/16925)
+>
+> （**警告/禁止**。行动的潜在==负面后果==）[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925) *[<kbd>![](pic/icon-more.svg) 了解更多 ![](pic/icon-more.png)</kbd>](https://github.com/orgs/community/discussions/16925)*
 
 
 
@@ -1636,29 +1656,45 @@ _^tab^_
 >
 > > [!NOTE]
 > >
-> > NOTE
+> > **这是 GitHub Style Alert / Callout 的小标题**
+> >
+> > 📘NOTE
 >
 > > [!TIP]
 > >
-> > TIP
+> > **这是 GitHub Style Alert / Callout 的小标题**
+> >
+> > 💡TIP
 >
 > > [!IMPORTANT]
 > >
-> > IMPORTANT
+> > **这是 GitHub Style Alert / Callout 的小标题**
+> >
+> > ☂️IMPORTANT
 >
 > > [!WARNING]
 > >
-> > WARNING
+> > **这是 GitHub Style Alert / Callout 的小标题**
+> >
+> > 🚫WARNING
 >
 > > [!CAUTION]
 > >
-> > CAUTION
+> > **这是 GitHub Style Alert / Callout 的小标题**
+> >
+> > ⚠️CAUTION
 
+### GSA / Callout 小标题
 
-
-> **VLOOK™ 还支持对 GitHub Style Alert 进行分栏排版**
+> **VLOOK™ 支持像「引用块小标题」那样为 GitHub Style Alert / Callout 添加小标题（仅顶部风格）**
 >
-> [<kbd>内容详见 ❯ GitHub Style Alert 分栏</kbd>](#GitHub Style Alert 分栏)
+> [<kbd>Details ❯ 引用块小标题</kbd>](guide.md#引用块小标题)
+
+### GSA / Callout 分栏
+
+> **VLOOK™ 支持对 GitHub Style Alert / Callout 进行分栏排版**
+>
+> [<kbd>详见 ❯ GitHub Style Alert 分栏</kbd>](#GitHub Style Alert 分栏)
 
 
 
@@ -2523,74 +2559,13 @@ $$
 
 
 
+**[<kbd>Details ❯ 流媒体平台示例</kbd>](sample-sp-video.md)**
+
+
+
 > [!TIP]
 >
 > 流媒体平台的嵌入视频也支持「**题注、自动编号**」，方式与为「表格」进行题注与自动编号一致 … [了解详情 ❯](guide.md#表格题注与自动编号)
-
-### B站视频
-
-*==内嵌 B 站视频（横屏）==*
-
-<iframe loading="lazy" src="//player.bilibili.com/player.html?isOutside=true&aid=113423643837219&bvid=BV1miDpY5ERh&cid=26611613913&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-
-> ###### 如何获取 B 站视频的「嵌入代码」？
->
-> ![获取B站视频嵌入代码](pic/bili-share-iframe.png#400w)
->
-> （ 如发现导出 HTML 后无法播放，请检查嵌入代码中的 src 内容是否没有 `https:` 前缀，添加后再进行尝试 ）
-
-> ###### 建议设置为不启用自动播放
->
-> 由于B站视频默认是自动播放的，如果希望调整，可以在添加「嵌入代码」中 `src` 字段末尾添加 `autoplay=0` ，示例如下：
->
-> *==添加「不自动播放」标识的示例==*
->
-> ```html
-> <iframe src="https://player.bilibili.com/player.html?bvid=BV1zhaiegE73&page=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
-> ```
->
-
-> ###### 本地打开导出后的 HTML 里面的 B 站视频无法播放？
->
-> 因为 B 站官网提供的「嵌入代码」中的视频链接 `src` 里没有 `https:` 前缀，这种情况下手工方式添加即可
-
-### 抖音视频
-
-*==内嵌抖音视频（竖屏）==*
-
-<iframe loading="lazy" src="https://open.douyin.com/player/video?vid=7122698345268743431#pt" scrolling="no" border="0" frameborder="0" framespacing="0" allowfullscreen="true"></iframe>
-
-> ###### 如何获取抖音视频的「嵌入代码」？
->
-> 由于抖音官方没有提供像B站的「嵌入代码」的分享方式，但可以以B站嵌入代码为模板，将里面的 `src` 替换为抖音视频流播放链接即可。
->
-> 抖音视频流播放链接中通过 `vid` 指定具体的视频标识，该标识可通过电脑的浏览器通过[抖音首页](https://www.douyin.com/discover)搜索打开视频后，从地址栏复制 `modal_id=` 后的内容。示例如下：
->
-> *==浏览器打开抖音视频后地址栏内容==*
->
-> ```http
-> https://www.douyin.com/discover?modal_id=7365002781440085275
-> ```
->
-> *==抖音视频「嵌入代码」示例模板==*
->
-> ```html
-> <iframe src="https://open.douyin.com/player/video?vid=7122698345268743431#portrait" scrolling="no" border="0" frameborder="0" framespacing="0" allowfullscreen="true"></iframe>
-> ```
-
-> [!TIP]
->
-> 对所有流媒体平台的视频默认都以「**横屏**」进行显示，如希望以「**竖屏**」显示，只需要在视频嵌入代码中 `src` 内容末尾添加 `#pt` 即可～
-
-### 腾讯视频
-
-*==内嵌腾讯视频==*
-
-<iframe loading="lazy" frameborder="0" src="https://v.qq.com/txp/iframe/player.html?vid=w3533fllb37" allowFullScreen="true"></iframe>
-
-> ###### 如何获取腾讯视频的「嵌入代码」？
->
-> ![获取腾讯视频嵌入代码](pic/vqq-share-iframe.png#400w)
 
 ## 常规视频
 
